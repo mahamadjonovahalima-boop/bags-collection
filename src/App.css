@@ -1,38 +1,237 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  color: #302923;
+  background: #faf8f5;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.header {
+  height: 85px;
+  padding: 0 8%;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-between;
+  background: #faf8f5;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #62483e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.logo span {
+  color: #b88e7b;
+}
+
+.header nav {
+  display: flex;
+  gap: 35px;
+}
+
+.header nav a {
+  color: #403831;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.header-note {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #897b72;
+}
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 60px 10%;
+  background:
+    linear-gradient(90deg, rgba(38,29,25,.75), rgba(38,29,25,.08)),
+    url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=1600') center 45%/cover;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 76px);
+  font-weight: 400;
+  line-height: 1.12;
+  margin: 20px 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.eyebrow {
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 25px;
+  color: #49372f;
+  background: #f6eee7;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.catalog {
+  padding: 80px 8%;
+}
+
+.section-heading {
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.section-heading > p:last-child {
+  color: #887c72;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.filter {
+  padding: 11px 20px;
+  background: transparent;
+  border: 1px solid #d9cec5;
+  border-radius: 30px;
+  cursor: pointer;
+  color: #55483e;
+}
+
+.filter.active {
+  background: #62483e;
+  color: white;
+  border-color: #62483e;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.loading {
+  text-align: center;
+  padding: 50px;
+}
+
+footer {
+  text-align: center;
+  background: #302923;
+  color: #fff;
+  padding: 40px;
+}
+
+footer h2 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 3px;
+}
+
+footer p {
+  font-size: 13px;
+  color: #d2c5bb;
+}
+
+.details-page {
+  padding: 40px 8%;
+}
+
+.back-button {
+  padding: 12px 20px;
+  border: 1px solid #b9a99c;
+  background: transparent;
+  cursor: pointer;
+  margin-bottom: 35px;
+}
+
+.details-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.details-card > img {
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+}
+
+.details-info h1, .not-found h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+}
+
+.details-info h2 {
+  color: #62483e;
+}
+
+.details-info p {
+  line-height: 1.8;
+}
+
+.not-found {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.not-found a {
+  color: #62483e;
+}
+
+@media (max-width: 850px) {
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  to {
-    transform: rotate(360deg);
+
+  .header {
+    padding: 15px 5%;
+  }
+
+  .header-note {
+    display: none;
+  }
+}
+
+@media (max-width: 550px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header nav {
+    gap: 12px;
+  }
+
+  .header nav a {
+    font-size: 12px;
+  }
+
+  .details-card {
+    grid-template-columns: 1fr;
+    gap: 25px;
   }
 }

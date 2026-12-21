@@ -1,0 +1,92 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Classic Elegance",
+      "price": 4500,
+      "category": "Классические",
+      "color": "Молочный",
+      "inStock": true,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800",
+      "description": "Элегантная молочная сумка для повседневных и праздничных образов."
+    },
+    {
+      "id": "2",
+      "title": "Urban Crossbody",
+      "price": 3200,
+      "category": "Кросс-боди",
+      "color": "Чёрный",
+      "inStock": true,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800",
+      "description": "Компактная чёрная сумка через плечо."
+    },
+    {
+      "id": "3",
+      "title": "Chocolate Tote",
+      "price": 5200,
+      "category": "Тоут",
+      "color": "Шоколадный",
+      "inStock": true,
+      "rating": 5.0,
+      "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800",
+      "description": "Вместительная сумка в роскошном шоколадном оттенке."
+    },
+    {
+      "id": "4",
+      "title": "Pink Dream",
+      "price": 2800,
+      "category": "Мини-сумки",
+      "color": "Пудровый",
+      "inStock": true,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=800",
+      "description": "Нежная мини-сумка пудрового цвета."
+    },
+    {
+      "id": "5",
+      "title": "Evening Glam",
+      "price": 3900,
+      "category": "Вечерние",
+      "color": "Бордовый",
+      "inStock": false,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800",
+      "description": "Изысканная вечерняя сумка для особых мероприятий."
+    },
+    {
+      "id": "6",
+      "title": "Beige Minimal",
+      "price": 4100,
+      "category": "Классические",
+      "color": "Бежевый",
+      "inStock": true,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800",
+      "description": "Универсальная бежевая сумка на каждый день."
+    },
+    {
+      "id": "7",
+      "title": "Luxury Brown",
+      "price": 6500,
+      "category": "Тоут",
+      "color": "Коричневый",
+      "inStock": true,
+      "rating": 5.0,
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800",
+      "description": "Стильная коричневая сумка премиального дизайна."
+    },
+    {
+      "id": "8",
+      "title": "White Cloud",
+      "price": 3500,
+      "category": "Мини-сумки",
+      "color": "Белый",
+      "inStock": true,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=800",
+      "description": "Белая мини-сумка для нежных и элегантных образов."
+    }
+  ]
+}
